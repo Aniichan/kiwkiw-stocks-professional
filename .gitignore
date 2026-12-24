@@ -1,0 +1,7 @@
+__pycache__/
+state.json
+state.json.*
+bot.lock
+KILL
+*.tmp
+.env
